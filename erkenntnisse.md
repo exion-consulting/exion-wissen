@@ -6,4 +6,4 @@ Eingangskorb, keine Dauerablage: Bewährtes wandert ins Playbook. Zuletzt aufger
 
 ## 2026-11
 
-- *(derzeit leer – alle Einträge sind in Playbooks verteilt)*
+- **Vertrieb – Demo im Erstgespräch zweigeteilt zeigen:** Eine Ergebnisseite mit der KI-Auswertung direkt nach dem Absenden wirkte wie Technik und wäre im echten Einsatz falsch, weil der Absender sie sähe. → Erst „So sieht es Ihr Kunde“ (nur Danke-Seite), dann „und jetzt schauen wir zu Ihnen ins Büro“ (neue Zeile im Sheet, Antwortentwurf im Postfach). Der Interessent sieht sein eigenes System statt einer Technik-Seite. (Pilote, `docs/anleitung.md` Abschnitt 3, 26.11.2026)
