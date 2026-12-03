@@ -25,6 +25,7 @@ Nicht alles auf einmal lesen, nur die Datei zum Thema der Aufgabe:
 | `_wissen\social-media-linkedin.md` | LinkedIn-Profil/Firmenseite einrichten, Titelbilder, Reichweite, Social-Media-Texte (EXION und Kunden) |
 | `_wissen\trading-backtest.md` | Trading-Strategien testen: Kriterien, Limits, Kosten, Vergleich, typische Rechenfehler |
 | `_wissen\dokumente-erzeugen.md` | Datenblätter, Preislisten, Kataloge, PDF/Word/Web aus Daten erzeugen – Vorlagen, Satz, Seitenumbruch/Index, Prüfungen, Produktbilder, KI-Titelbild, Herstellerunterlagen |
+| `_wissen\marke-design.md` | Markenkonzept, Logo modernisieren, Stilrichtungen, Markenhandbuch, Fahrzeugbeschriftung, Druckdaten (SVG) |
 | `_wissen\arbeitsumgebung.md` | Befehle, Werkzeuge und Eigenheiten auf JJs Windows-PC, Anleitungen für JJ, GitHub/Sicherung, Sitzungen |
 | `_wissen\erkenntnisse.md` | vor jedem neuen Projekt kurz überfliegen: Stolpersteine und Lösungen |
 
