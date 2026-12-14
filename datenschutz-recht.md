@@ -1,6 +1,6 @@
 # Playbook: Datenschutz und Recht (Praxis-Checkliste)
 
-Stand: 03.12.2026 · Keine Rechtsberatung – Orientierung aus den bisherigen Projekten. Bei Unsicherheit Fachanwalt / Steuerberater einbeziehen.
+Stand: 14.12.2026 · Keine Rechtsberatung – Orientierung aus den bisherigen Projekten. Bei Unsicherheit Fachanwalt / Steuerberater einbeziehen.
 
 **Grundsatz (seit 28.10.2026):** Jedes Projekt wird von Anfang an DSGVO- und EU-AI-Act-konform geplant und gebaut. Jedes Konzept enthält einen Abschnitt „Datenschutz & AI Act“ (Pflichtpunkte siehe `Projekte\CLAUDE.md`). Diese Datei ist die Checkliste dafür.
 
@@ -79,6 +79,7 @@ Stand: 03.12.2026 · Keine Rechtsberatung – Orientierung aus den bisherigen Pr
 - **KI-Training/Ausgaben:** § 44b UrhG (Text- und Data-Mining, Nutzungsvorbehalt nur maschinenlesbar wirksam). LAION: LG Hamburg 27.09.2024, OLG Hamburg 10.12.2025 – Klage abgewiesen; BGH I ZR 281/25, verhandelt 03.09.2026, Entscheidung offen (Verkündungstermin nicht belegt, **nachtragen**). GEMA gegen OpenAI: LG München I 11.11.2025, Az. 42 O 14139/24 – Liedtexte im Modell = Vervielfältigung, Haftung des Anbieters; **nicht rechtskräftig** (Berufung angekündigt). Wer eine Ausgabe mit erkennbar fremdem Werk veröffentlicht, kann selbst haften (§ 97 UrhG, Folgerung).
 - **Deepfakes:** Kennzeichnung nach Art. 50 Abs. 4 AI Act seit 02.08.2026. **§ 201b StGB ist nur Regierungsentwurf** (BR-Drs. 590/26 vom 09.10.2026) – nicht als geltend darstellen; Stand im DIP prüfen. Recht am eigenen Bild (§§ 22, 23 KUG) gilt.
 - **Fotos und Namen von Mitarbeitenden** (Website „Ihre Ansprechpartner“, Fahrzeug, Social Media): nur mit **schriftlicher Einwilligung** jeder gezeigten Person (Recht am eigenen Bild §§ 22, 23 KUG, DSGVO). Im Arbeitsverhältnis ist die Freiwilligkeit heikel, deshalb ausdrücklich freiwillig gestalten. Die Einwilligung ist widerrufbar, das Foto muss dann entfernt werden können. Kunden-Betriebe auf Fotos nur mit deren Erlaubnis. KI-erzeugte Personen nie als „unser Team“ ausgeben (irreführend), als Beispielbild kennzeichnen. Praktische Ableitung, keine geprüfte Rechtsaussage. (Gastromatec, 03.12.2026)
+- **Projektfotos vom Kunden für die Website** (z. B. Anlagen in Hallen anderer Firmen): Handyfotos enthalten **GPS-Standort** in den EXIF-Daten → Originalordner in `.gitignore`, nur lokal; Bilder beim Bearbeiten neu speichern, dann sind die Metadaten weg. Logos, Firmen- und Kundenschilder sowie Personen wegretuschieren. Schriftliche Freigabe von **Betreiber der Halle und Fotograf** einholen, jedes Bild im Medienregister mit Quelle und Bearbeitung führen. Bearbeitete Zustände (z. B. „Licht aus“) kennzeichnen. Praktische Ableitung, keine geprüfte Rechtsaussage. (justluxx-website, 14.12.2026)
 - Quellen und Rohtexte: Recherche-Bericht 17.11.2026 (exion-workspace, Brainstorming „Legal Day“); vor Verwendung in Unterlagen Datum prüfen. (exion-workspace, 17.11.2026)
 
 ## GoBD (bei Software mit Belegen/Rechnungen)

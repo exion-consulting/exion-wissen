@@ -1,6 +1,6 @@
 # Playbook: Websites
 
-Stand: 28.10.2026 · Quelle: `exion-website` (www.exion.consulting) – dort liegt der vollständige, funktionierende Code zum Abschauen.
+Stand: 14.12.2026 (Abschnitt „Hero mit Lichtwirkung“ aus justluxx-website) · Quelle: `exion-website` (www.exion.consulting) – dort liegt der vollständige, funktionierende Code zum Abschauen.
 
 ## Standard-Technik
 
@@ -65,6 +65,16 @@ Vorlage: `exion-website/public/.htaccess` – enthält:
 - Spam-Falle: unsichtbares Feld `website` (Honeypot) statt Captcha – kein externer Dienst nötig.
 - Bei Fehlern immer die E-Mail-Adresse als Ausweg anzeigen.
 - Vorlage: `exion-website/src/components/ContactForm.astro`, `DownloadForm.astro`.
+
+## Hero mit Lichtwirkung (Bildwelt aus echten Kundenfotos)
+
+- **Echtes Kundenfoto schlägt KI-Bild und 3D-Rendering.** Im Vergleich (GPT-Bilder, Blender-Szenen, Projektfotos) waren echte Projektfotos am glaubwürdigsten und zeigen das echte Produkt. Erst nach eigenen Fotos fragen, bevor Bilder erzeugt werden.
+- **Animation aus einem Foto, ohne KI:** Ein Skript (Blender im Hintergrund + numpy) leitet aus dem Foto Ebenen ab: *aus* (abgedunkelt), *Leuchten*, *Raum* und eine *Tiefenkarte*. Der Browser (WebGL) addiert sie im linearen Farbraum wieder zum Originalfoto; über die Tiefenkarte gehen die Leuchten nacheinander in die Tiefe an. Lage der Leuchtenreihe aus hellen Pixeln vermessen (Ausgleichsgerade) → Linien/Etiketten sitzen exakt.
+- **Pflichten:** ohne JavaScript/WebGL bleibt das Foto stehen; bei `prefers-reduced-motion` sofort Endzustand; Ablauf nur einmal je Sitzung (`sessionStorage`); bearbeiteten Dunkelzustand kennzeichnen („Visualisierung auf Basis eines Projektfotos“); Lichtfarben-Umschalter nur als „lieferbare Ausführungen“, wenn die Farbe nicht stufenlos einstellbar ist.
+- **Testhilfen einbauen:** `#t=2500` friert die Zeit ein, `#ruhig` zeigt den Endzustand → Bildschirmfotos jedes Zustands für Review-Runden.
+- **Linie nie durch Text:** Eine gezeichnete Linie (Canvas) spart Textblöcke aus: Rechtecke der Textelemente zum Zeichenbereich hinzufügen und `clip("evenodd")`.
+- **KI-Bilder (GPT) nur als Zielbild:** Sie erfinden Marken, Wände und Bauteile (Fantasiemarke auf einem Regal). Nie als Website-Medien verwenden; brauchbare Ideen (z. B. dunkle Textzone) mit eigenen Mitteln umsetzen.
+- Beispiel: `justluxx\justluxx-website\design\prototyp\runde3\` (`licht.js`), Ebenen-Skript `design\medien\hero\foto_licht.py`. (justluxx-website, 14.12.2026)
 
 ## Angebot an Kunden
 

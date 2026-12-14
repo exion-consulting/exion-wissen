@@ -1,6 +1,6 @@
 # Playbook: Arbeitsumgebung (JJs PC, Werkzeuge, Anleitungen für JJ)
 
-Stand: 03.12.2026 · Entstanden beim Aufräumen von `erkenntnisse.md` (Einträge 27.10.–06.11.2026 aus justluxx-ERP, exion-workspace, exion-wissen).
+Stand: 14.12.2026 · Entstanden beim Aufräumen von `erkenntnisse.md` (Einträge 27.10.–06.11.2026 aus justluxx-ERP, exion-workspace, exion-wissen).
 Gilt für alle Projekte auf JJs Windows-11-PC (PowerShell 5.1 + Git Bash).
 
 ## Werkzeuge auf dem PC
@@ -18,6 +18,7 @@ Gilt für alle Projekte auf JJs Windows-11-PC (PowerShell 5.1 + Git Bash).
 - **PowerShell + `ssh "…\"…\"…"`:** Verschachtelte Anführungszeichen kommen auf dem Server kaputt an („unexpected EOF“) → solche Befehle nicht als Einzeiler: erst `ssh benutzer@server`, dann den Befehl dort einfügen. (justluxx-ERP, 29.10.)
 - **API-Guthaben im Max-Abo:** Das Max-Abo enthält 100 $ API-Guthaben pro Monat, einmal über den Link in der Meldung in Claude Code aktivieren. Nutzen für Demos, Tests und Schulungsbeispiele (z. B. n8n mit Claude), nicht für den Echtbetrieb bei Kunden (dort eigenes API-Konto je Kunde oder klare Weiterberechnung). Bedingungen (Verfall, erlaubte Nutzung) vor dem Einlösen prüfen; keine personenbezogenen Daten ohne AVV mit Anthropic, für Demos nur Testdaten. (exion-workspace, 03.11.)
 - **Lange Seiten als Bild prüfen:** Ein Edge-Screenshot einer ganzen Seite (z. B. 1280 × 7600 px) wird beim Ansehen so stark verkleinert, dass Fehler nicht zu sehen sind. Deshalb mit PowerShell `System.Drawing` in Streifen von ca. 1.300 px schneiden (`$b.Clone((New-Object System.Drawing.Rectangle 0,$y,$b.Width,$h), $b.PixelFormat).Save(...)`) und einzeln ansehen. Gezielte Ausschnitte mehrerer Stellen lassen sich per `DrawImage` zu einem Vergleichsbild zusammensetzen. Mehrere PNGs aus einem Projekt erzeugt am einfachsten ein Node-Skript, das `msedge.exe` per `execFileSync` aufruft (keine Pfadprobleme zwischen Bash und PowerShell). Beispiel: `Gastromatec/tools/render-png.js`. (Gastromatec, 03.12.2026)
+- **Bilder und WebGL ohne Zusatzprogramme:** ImageMagick und ffmpeg sind nicht installiert. iPhone-Fotos (HEIC) öffnet PowerShell über WPF (`Add-Type -AssemblyName PresentationCore`, `[Windows.Media.Imaging.BitmapDecoder]::Create(...)`, HEIF-Erweiterung ist installiert). Für Bildbearbeitung mit Rechnen (Ebenen, Masken, Unschärfe) dient Blender im Hintergrund mit numpy: `blender.exe --background --factory-startup --python skript.py -- <argumente>`. Seiten mit WebGL fotografiert Chrome nur mit `--headless=new --use-angle=swiftshader --enable-unsafe-swiftshader --virtual-time-budget=6000 --screenshot=...`; Chrome schreibt dabei auf stderr → im Skript `$ErrorActionPreference = "Continue"` und `2>&1 | Out-Null`. Deutsche Anführungszeichen „…“ in PowerShell-Befehlen führten zu Parserfehlern → solche Texte mit dem Edit-Werkzeug ändern. Projekt-Hooks (z. B. Website Factory) blockieren Schreiben außerhalb des Projektordners → `/logbuch` dann aus einer Sitzung in `Projekte\_wissen` ausführen. (justluxx-website, 14.12.2026)
 
 ## Sitzungen, Sicherung, GitHub
 
