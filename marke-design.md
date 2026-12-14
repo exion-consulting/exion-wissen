@@ -1,7 +1,14 @@
 # Playbook: Marke & Design (Markenkonzept, Logo, Fahrzeugbeschriftung, Druckdaten)
 
-Stand: 03.12.2026 · Quelle: `Gastromatec` (Markenkonzept für einen Gastronomie-Technik-Betrieb: 3 Stilrichtungen, Markenhandbuch, SVG-Druckdaten; Beispiel `brand/stilrichtungen.html`, `brand/markenhandbuch.html`, `tools/build-assets.js`, `tools/render-png.js`, `docs/bildauftraege-ki.md`).
-Kundenmarke ≠ EXION-Marke: in Kundenprojekten nie EXION-Orange oder Montserrat verwenden.
+Stand: 13.12.2026 · Quelle: `Gastromatec` (Markenkonzept für einen Gastronomie-Technik-Betrieb: 3 Stilrichtungen, Markenhandbuch, SVG-Druckdaten; Beispiel `brand/stilrichtungen.html`, `brand/markenhandbuch.html`, `tools/build-assets.js`, `tools/render-png.js`, `docs/bildauftraege-ki.md`).
+Kundenmarke ≠ EXION-Marke: in Kundenprojekten nie EXION-Orange, EXION-Navy oder Montserrat verwenden.
+
+## EXION-Marke (Farben)
+
+- Schwarz/Dunkelgrau auf Weiß, Schrift Montserrat (lokal eingebunden).
+- **Navy `#14213D`** ist feste Markenfarbe (steckt in der Netzwerk-Grafik). (Project Studio, CI-1, 13.12.2026)
+- **Orange `#C14705`** nur als dünne Linie, Rahmen, Markierung – nie Fläche oder Text. Ausnahme: Füllung des Fortschrittsbalkens im Project Studio (E4).
+- **Farben je Anforderungsart, nur im Project Studio** (CI-2): Ziel `#1D6A86`, Muss `#14213D`, Soll `#4C6A9A`, Kann `#6E7A8C`, Tabu `#9B3440`, Vorbild `#8E6E1E`. Nur für Streifen und Zeichen, **nie als Schriftfarbe** (Kann und Vorbild erreichen als Text keine 4,5:1). Immer zusätzlich Zeichen und Text, nie Farbe allein. Kontrast nach WCAG AA prüfen (`exion-project-studio\werkzeuge\kontrast.mjs`). (13.12.2026)
 
 ## Vorgehen
 
